@@ -10,7 +10,7 @@ Sin saber programar. Hecho para evitar los errores típicos de instalación (el 
 `claude: command not found`, problemas de PATH, permisos, etc.).
 
 <p align="center">
-  <a href="https://github.com/Hainrixz/claude-cmd/releases/latest"><b>📥 Descarga directa — última versión</b></a>
+  <a href="https://github.com/soyenriquerocha/claude-cmd/releases/latest"><b>📥 Descarga directa — última versión</b></a>
 </p>
 
 ---
@@ -35,7 +35,7 @@ Esta es la forma más simple. No descarga ningún archivo, así que macOS **no m
 2. Copia y pega este comando, y pulsa `Enter`:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Hainrixz/claude-cmd/main/install-mac.command | bash
+curl -fsSL https://raw.githubusercontent.com/soyenriquerocha/claude-cmd/main/install-mac.command | bash
 ```
 
 3. Cuando termine, busca **"Claude Terminal"** en tu Escritorio y haz doble clic. ✅
@@ -52,7 +52,7 @@ un **aviso de seguridad** la primera vez (*"macOS no puede comprobar si install-
 contiene software malicioso"*). Es normal en cualquier app gratuita que no paga la firma de
 Apple — **no es un virus**. Así lo saltas:
 
-1. Descarga **[`install-mac.command`](https://raw.githubusercontent.com/Hainrixz/claude-cmd/main/install-mac.command)**
+1. Descarga **[`install-mac.command`](https://raw.githubusercontent.com/soyenriquerocha/claude-cmd/main/install-mac.command)**
    y haz **doble clic**. Cuando aparezca el aviso, pulsa **Listo** (no "Mover a la papelera").
 2. Abre **Ajustes del Sistema → Privacidad y Seguridad**.
 3. Baja hasta la sección **Seguridad**: verás *"install-mac.command" se bloqueó…* con el
@@ -79,7 +79,7 @@ Apple — **no es un virus**. Así lo saltas:
 
 ### Opción A — Descargar el archivo (recomendado)
 
-1. Descarga **[`install-windows.bat`](https://raw.githubusercontent.com/Hainrixz/claude-cmd/main/install-windows.bat)**.
+1. Descarga **[`install-windows.bat`](https://raw.githubusercontent.com/soyenriquerocha/claude-cmd/main/install-windows.bat)**.
 2. Haz **doble clic** en el archivo.
 3. Si aparece **SmartScreen** ("Windows protegió su PC"):
    **"Más información" → "Ejecutar de todas formas"**.
@@ -89,7 +89,7 @@ Apple — **no es un virus**. Así lo saltas:
 Abre **PowerShell** (botón Inicio → escribe "PowerShell" → Enter), pega esto y pulsa Enter:
 
 ```powershell
-irm https://raw.githubusercontent.com/Hainrixz/claude-cmd/main/install-windows.ps1 | iex
+irm https://raw.githubusercontent.com/soyenriquerocha/claude-cmd/main/install-windows.ps1 | iex
 ```
 
 Cuando termine, busca **"Claude Terminal"** en tu Escritorio y haz doble clic. ✅
@@ -105,7 +105,7 @@ Cuando termine, busca **"Claude Terminal"** en tu Escritorio y haz doble clic. �
 Abre tu **terminal**, pega esto y pulsa **Enter**:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Hainrixz/claude-cmd/main/install-linux.sh | bash
+curl -fsSL https://raw.githubusercontent.com/soyenriquerocha/claude-cmd/main/install-linux.sh | bash
 ```
 
 Cuando termine, busca **"Claude Terminal"** en tu **menú de aplicaciones** (y en el Escritorio, si
@@ -122,7 +122,7 @@ tienes), o escribe `claude-terminal` en una terminal nueva. ✅
 
 ### O descarga el archivo
 
-Descarga **[`install-linux.sh`](https://raw.githubusercontent.com/Hainrixz/claude-cmd/main/install-linux.sh)** y ejecútalo:
+Descarga **[`install-linux.sh`](https://raw.githubusercontent.com/soyenriquerocha/claude-cmd/main/install-linux.sh)** y ejecútalo:
 
 ```bash
 chmod +x install-linux.sh && ./install-linux.sh

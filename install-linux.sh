@@ -4,11 +4,11 @@
 # id: er-033d3bf1
 #
 # install-linux.sh — Instalador "un comando" de Claude Code para Linux
-# Repo: https://github.com/Hainrixz/claude-cmd
+# Repo: https://github.com/soyenriquerocha/claude-cmd
 #
 # Funciona de 2 formas:
 #   1) Pegando en tu terminal:
-#        curl -fsSL https://raw.githubusercontent.com/Hainrixz/claude-cmd/main/install-linux.sh | bash
+#        curl -fsSL https://raw.githubusercontent.com/soyenriquerocha/claude-cmd/main/install-linux.sh | bash
 #   2) Descargándolo y ejecutándolo:  bash install-linux.sh
 #
 # Qué hace:

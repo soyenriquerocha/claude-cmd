@@ -1,7 +1,7 @@
 @echo off
 REM ============================================================================
 REM  install-windows.bat  -  Instalador "un clic" de Claude Code para Windows
-REM  Repo: https://github.com/Hainrixz/claude-cmd
+REM  Repo: https://github.com/soyenriquerocha/claude-cmd
 REM
 REM  Doble clic en este archivo. Si Windows muestra SmartScreen:
 REM     "Mas informacion" -> "Ejecutar de todas formas".
@@ -21,7 +21,7 @@ echo ============================================================
 echo.
 
 set "PS1_LOCAL=%~dp0install-windows.ps1"
-set "PS1_URL=https://raw.githubusercontent.com/Hainrixz/claude-cmd/main/install-windows.ps1"
+set "PS1_URL=https://raw.githubusercontent.com/soyenriquerocha/claude-cmd/main/install-windows.ps1"
 set "PS1_TEMP=%TEMP%\claude-cmd-install-windows.ps1"
 set "RC=0"
 

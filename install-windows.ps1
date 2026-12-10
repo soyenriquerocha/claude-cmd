@@ -11,7 +11,7 @@
       su ventana), ver las sesiones activas y cerrarlas.
     - Es idempotente. Mensajes en espanol. No requiere administrador.
 .NOTES
-    Repo: https://github.com/Hainrixz/claude-cmd
+    Repo: https://github.com/soyenriquerocha/claude-cmd
     Modo avanzado (--dangerously-skip-permissions): se elige POR SESION en el hub
     ([N] normal / [A] avanzada); ya no se hornea un flag global.
 #>

@@ -1,12 +1,12 @@
 #!/bin/bash
 #
 # install-mac.command — Instalador "un clic" de Claude Code para macOS
-# Repo: https://github.com/Hainrixz/claude-cmd
+# Repo: https://github.com/soyenriquerocha/claude-cmd
 #
 # Funciona de 3 formas:
 #   1) Doble clic en este archivo (Finder abre Terminal y lo ejecuta).
 #   2) Pegando en Terminal:
-#        curl -fsSL https://raw.githubusercontent.com/Hainrixz/claude-cmd/main/install-mac.command | bash
+#        curl -fsSL https://raw.githubusercontent.com/soyenriquerocha/claude-cmd/main/install-mac.command | bash
 #   3) Ejecutándolo directamente:  bash install-mac.command
 #
 # Qué hace:
